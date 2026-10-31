@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 280" width="1000" height="280" role="img" aria-label="Kevin Alves Silva, desenvolvedor web em formação">
+  <title>Kevin Alves Silva, desenvolvedor web em formação</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.55" stop-color="#10233f"/>
+      <stop offset="1" stop-color="#0d1b2e"/>
+    </linearGradient>
+    <linearGradient id="nome" x1="0" x2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#a9cdff"/>
+    </linearGradient>
+    <clipPath id="quadro"><rect width="1000" height="280" rx="18"/></clipPath>
+    <clipPath id="digita"><rect x="90" y="60" height="90" width="0"><animate attributeName="width" from="0" to="820" dur="1.8s" begin="0.3s" fill="freeze"/></rect></clipPath>
+  </defs>
+  <style>
+    .p { animation: flutua 8s ease-in-out infinite; opacity: .55; }
+    @keyframes flutua { 0%,100% { transform: translateY(0); opacity: .15; } 50% { transform: translateY(-22px); opacity: .85; } }
+    .w1 { animation: ondaA 9s linear infinite; }
+    .w2 { animation: ondaB 14s linear infinite; }
+    @keyframes ondaA { from { transform: translateX(0); } to { transform: translateX(-500px); } }
+    @keyframes ondaB { from { transform: translateX(-500px); } to { transform: translateX(0); } }
+    .t { opacity: 0; font-family: Consolas, "Courier New", monospace; font-size: 23px; fill: #8fb8ff; text-anchor: middle; animation: troca 12s infinite; }
+    .t2 { animation-delay: 4s; }
+    .t3 { animation-delay: 8s; }
+    @keyframes troca { 0% { opacity: 0; } 4% { opacity: 1; } 29% { opacity: 1; } 33% { opacity: 0; } 100% { opacity: 0; } }
+    .cursor { animation: pisca 1s steps(1) infinite; }
+    @keyframes pisca { 0%,100% { opacity: 1; } 50% { opacity: 0; } }
+    .linha { transform-origin: 500px 0; animation: abre 1.2s ease-out 1.6s both; }
+    @keyframes abre { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+  </style>
+
+  <g clip-path="url(#quadro)">
+    <rect width="1000" height="280" fill="url(#bg)"/>
+    <circle class="p" cx="361" cy="68" r="3" fill="#ffffff" style="animation-duration:6s;animation-delay:-0.4s"/>
+    <circle class="p" cx="126" cy="123" r="1.5" fill="#8fb8ff" style="animation-duration:8s;animation-delay:-0.2s"/>
+    <circle class="p" cx="458" cy="47" r="2" fill="#58a6ff" style="animation-duration:6s;animation-delay:-3.3s"/>
+    <circle class="p" cx="876" cy="174" r="1.5" fill="#ffffff" style="animation-duration:8s;animation-delay:-3.8s"/>
+    <circle class="p" cx="93" cy="177" r="3" fill="#58a6ff" style="animation-duration:6s;animation-delay:-5.9s"/>
+    <circle class="p" cx="600" cy="64" r="2.5" fill="#58a6ff" style="animation-duration:12s;animation-delay:-0.9s"/>
+    <circle class="p" cx="614" cy="108" r="2" fill="#ffffff" style="animation-duration:6s;animation-delay:-3.5s"/>
+    <circle class="p" cx="222" cy="125" r="1.5" fill="#ffffff" style="animation-duration:6s;animation-delay:-3.4s"/>
+    <circle class="p" cx="240" cy="157" r="3" fill="#8fb8ff" style="animation-duration:10s;animation-delay:-2.8s"/>
+    <circle class="p" cx="400" cy="106" r="2" fill="#58a6ff" style="animation-duration:8s;animation-delay:-4.2s"/>
+    <circle class="p" cx="113" cy="177" r="2.5" fill="#ffffff" style="animation-duration:12s;animation-delay:-5.3s"/>
+    <circle class="p" cx="489" cy="103" r="1.5" fill="#58a6ff" style="animation-duration:6s;animation-delay:-3.1s"/>
+    <circle class="p" cx="805" cy="117" r="2" fill="#ffffff" style="animation-duration:12s;animation-delay:-2.5s"/>
+    <circle class="p" cx="109" cy="172" r="2.5" fill="#ffffff" style="animation-duration:10s;animation-delay:-4.2s"/>
+    <circle class="p" cx="538" cy="178" r="3" fill="#8fb8ff" style="animation-duration:6s;animation-delay:-5.0s"/>
+    <circle class="p" cx="515" cy="200" r="1.5" fill="#8fb8ff" style="animation-duration:6s;animation-delay:-4.4s"/>
+    <g transform="translate(0 232)"><path class="w2" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#388bfd" fill-opacity="0.16"/></g>
+    <g transform="translate(0 246)"><path class="w1" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#58a6ff" fill-opacity="0.22"/></g>
+
+    <g clip-path="url(#digita)">
+      <text x="500" y="122" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="url(#nome)">Kevin Alves Silva</text>
+    </g>
+    <rect class="linha" x="440" y="140" width="120" height="4" rx="2" fill="#58a6ff"/>
+    <text class="t t1" x="500" y="186">Desenvolvedor web em formação</text>
+    <text class="t t2" x="500" y="186">Análise e Desenvolvimento de Sistemas · SPTech</text>
+    <text class="t t3" x="500" y="186">HTML · CSS · JavaScript · Node.js · MySQL</text>
+  </g>
+</svg>

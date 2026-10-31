@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="presentation" aria-hidden="true">
+  <style>
+    .a { animation: ondaA 9s linear infinite; }
+    .b { animation: ondaB 14s linear infinite; }
+    @keyframes ondaA { from { transform: translateX(0); } to { transform: translateX(-500px); } }
+    @keyframes ondaB { from { transform: translateX(-500px); } to { transform: translateX(0); } }
+  </style>
+  <g transform="translate(0 40)"><path class="b" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#388bfd" fill-opacity="0.25"/></g>
+  <g transform="translate(0 54)"><path class="a" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#58a6ff" fill-opacity="0.35"/></g>
+</svg>

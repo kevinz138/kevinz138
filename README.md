@@ -1,38 +1,42 @@
 <div align="center">
-<samp>
-    I'm a software developer
-    <br>
-    Working on web technology
-    <br>
-    <br>
-    <sub>This is a SPTech student's account</sub>
-</samp>
-<br> 
+
+<img src="assets/banner.svg" alt="Kevin Alves Silva, desenvolvedor web em formação" width="100%">
+
 <br>
 
-### Skills:
-
-[![My Skills](https://skillicons.dev/icons?i=html,css,js)](https://skillicons.dev)
-<br>
-<br>
-[![My Skills](https://skillicons.dev/icons?i=nodejs,java)](https://skillicons.dev)
-<br>
-<br>
-[![My Skills](https://skillicons.dev/icons?i=mysql,git)](https://skillicons.dev)
-</picture>
-
-<p align="center">
-	<!-- <img height="50%" width="auto" src ="https://github-readme-stats.vercel.app/api?username=kevinz138&show_icons=true&include_all_commits=true&theme=darcula&hide_border=true&bg_color=00000000"> -->
-	<!-- <img height="50%" width="auto" src ="https://github-readme-stats.vercel.app/api/top-langs/?username=kevinz138&layout=compact&hide_border=true&theme=darcula&bg_color=00000000"> -->
-	<img src ="https://streak-stats.demolab.com/?user=kevinz138&theme=darcula&hide_border=true&background=FFFFFF00">
-</p>
-<br>
-
-<table>
-<tr>
-<td><a href="https://github.com/kevinz138"><img height="30" src="https://skillicons.dev/icons?i=github"></a></td>
-<td valign="middle"><a href="https://github.com/kevinz138" style="font-size:20px">kevinz138</a></td>
-</tr>
-</table>
+<a href="https://www.linkedin.com/in/kevin-alves-a6b74243b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="https://github.com/kevinz138"><img src="https://img.shields.io/badge/GitHub-kevinz138-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 
 </div>
+
+## Sobre mim
+
+Estudante de Análise e Desenvolvimento de Sistemas na São Paulo Tech School, com foco em desenvolvimento web. Gosto de construir projetos de ponta a ponta, da interface à API e ao banco de dados, e de transformar uma ideia em algo que funciona e que as pessoas conseguem usar.
+
+Atualmente trabalho com **HTML, CSS e JavaScript** no front-end e com **Node.js, Java e MySQL** no back-end, versionando tudo com **Git**.
+
+## Tecnologias
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,nodejs,java,mysql,git,github,vscode&perline=9" alt="HTML, CSS, JavaScript, Node.js, Java, MySQL, Git, GitHub e VS Code">
+</p>
+
+| Área | Tecnologias |
+|---|---|
+| Front-end | HTML, CSS, JavaScript |
+| Back-end | Node.js, Java |
+| Banco de dados | MySQL |
+| Ferramentas | Git, GitHub, VS Code |
+
+## Estatísticas no GitHub
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com/?user=kevinz138&theme=dark&hide_border=true&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF" alt="Sequência de contribuições no GitHub">
+</div>
+
+## Contato
+
+- LinkedIn: [linkedin.com/in/kevin-alves-a6b74243b](https://www.linkedin.com/in/kevin-alves-a6b74243b/)
+- GitHub: [@kevinz138](https://github.com/kevinz138)
+
+<img src="assets/rodape.svg" alt="" width="100%">
