@@ -1,31 +1,31 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Kevin Alves Silva, desenvolvedor web em formação">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Kevin Alves Silva">
   <defs>
     <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0" stop-color="#161B22"/><stop offset="1" stop-color="#0D1117"/>
     </linearGradient>
-    <linearGradient id="ouro" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
-      <stop offset="0" stop-color="#FFB703"/><stop offset=".5" stop-color="#FFF1A8"/><stop offset="1" stop-color="#FFB703"/>
+    <linearGradient id="azul" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="500" y2="0" spreadMethod="repeat">
+      <stop offset="0" stop-color="#1F6FEB"/><stop offset=".5" stop-color="#A5D6FF"/><stop offset="1" stop-color="#1F6FEB"/>
       <animateTransform attributeName="gradientTransform" type="translate" from="-500 0" to="500 0" dur="5s" repeatCount="indefinite"/>
     </linearGradient>
     <radialGradient id="brilho" cx=".5" cy=".5" r=".5">
-      <stop offset="0" stop-color="#FFD23F" stop-opacity=".28"/><stop offset="1" stop-color="#FFD23F" stop-opacity="0"/>
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".28"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="feixe" x1="0" x2="1">
-      <stop offset="0" stop-color="#FFD23F" stop-opacity="0"/><stop offset=".5" stop-color="#FFD23F" stop-opacity=".10"/><stop offset="1" stop-color="#FFD23F" stop-opacity="0"/>
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0"/><stop offset=".5" stop-color="#58A6FF" stop-opacity=".10"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
     </linearGradient>
     <pattern id="pontos" width="28" height="28" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.2" fill="#FFD23F" fill-opacity=".10"/>
+      <circle cx="2" cy="2" r="1.2" fill="#58A6FF" fill-opacity=".12"/>
     </pattern>
-    <clipPath id="recorte"><rect width="1200" height="320" rx="20"/></clipPath>
+    <clipPath id="recorte"><rect width="1200" height="300" rx="20"/></clipPath>
   </defs>
   <style>
     text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
     .entra{opacity:0;animation:subir 1s ease-out forwards}
-    .d1{animation-delay:.2s}.d2{animation-delay:.6s}.d3{animation-delay:1s}
+    .d1{animation-delay:.2s}.d2{animation-delay:.7s}
     .bola{animation:flutuar 7s ease-in-out infinite}
     .b2{animation-duration:9s;animation-delay:-3s}.b3{animation-duration:11s;animation-delay:-6s}
     .feixe{animation:varrer 9s linear infinite}
-    .linha{stroke-dasharray:220;stroke-dashoffset:220;animation:desenhar 1.4s ease-out 1.2s forwards}
+    .linha{stroke-dasharray:220;stroke-dashoffset:220;animation:desenhar 1.4s ease-out 1.1s forwards}
     .pisca{animation:pulsar 2.6s ease-in-out infinite}
     @keyframes subir{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
     @keyframes flutuar{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
@@ -35,20 +35,19 @@
     @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important;stroke-dashoffset:0!important}}
   </style>
   <g clip-path="url(#recorte)">
-    <rect width="1200" height="320" fill="url(#fundo)"/>
-    <rect width="1200" height="320" fill="url(#pontos)"/>
+    <rect width="1200" height="300" fill="url(#fundo)"/>
+    <rect width="1200" height="300" fill="url(#pontos)"/>
     <circle class="bola" cx="150" cy="90" r="120" fill="url(#brilho)"/>
-    <circle class="bola b2" cx="1060" cy="240" r="150" fill="url(#brilho)"/>
+    <circle class="bola b2" cx="1060" cy="230" r="150" fill="url(#brilho)"/>
     <circle class="bola b3" cx="620" cy="20" r="110" fill="url(#brilho)"/>
-    <rect class="feixe" x="0" y="0" width="260" height="320" fill="url(#feixe)" transform="skewX(-18)"/>
-    <circle class="pisca" cx="260" cy="70" r="3" fill="#FFD23F"/>
-    <circle class="pisca" style="animation-delay:-1s" cx="960" cy="110" r="2.5" fill="#FFD23F"/>
-    <circle class="pisca" style="animation-delay:-2s" cx="1100" cy="60" r="2" fill="#FFD23F"/>
-    <circle class="pisca" style="animation-delay:-.5s" cx="120" cy="250" r="2.5" fill="#FFD23F"/>
-    <text class="entra d1" x="600" y="150" text-anchor="middle" font-size="68" font-weight="800" fill="url(#ouro)">Kevin Alves Silva</text>
-    <text class="entra d2" x="600" y="203" text-anchor="middle" font-size="27" fill="#E6EDF3">Desenvolvedor web em formação</text>
-    <text class="entra d3" x="600" y="243" text-anchor="middle" font-size="15" font-weight="600" letter-spacing="3.5" fill="#FFD23F">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS  ·  SPTECH</text>
-    <line class="linha" x1="490" y1="272" x2="710" y2="272" stroke="#FFD23F" stroke-width="3" stroke-linecap="round"/>
+    <rect class="feixe" x="0" y="0" width="260" height="300" fill="url(#feixe)" transform="skewX(-18)"/>
+    <circle class="pisca" cx="260" cy="70" r="3" fill="#58A6FF"/>
+    <circle class="pisca" style="animation-delay:-1s" cx="960" cy="110" r="2.5" fill="#58A6FF"/>
+    <circle class="pisca" style="animation-delay:-2s" cx="1100" cy="60" r="2" fill="#58A6FF"/>
+    <circle class="pisca" style="animation-delay:-.5s" cx="120" cy="240" r="2.5" fill="#58A6FF"/>
+    <text class="entra d1" x="600" y="150" text-anchor="middle" font-size="68" font-weight="800" fill="url(#azul)">Kevin Alves Silva</text>
+    <text class="entra d2" x="600" y="206" text-anchor="middle" font-size="16" font-weight="600" letter-spacing="3.5" fill="#79C0FF">ANÁLISE E DESENVOLVIMENTO DE SISTEMAS  ·  SPTECH</text>
+    <line class="linha" x1="490" y1="244" x2="710" y2="244" stroke="#58A6FF" stroke-width="3" stroke-linecap="round"/>
   </g>
-  <rect x="1" y="1" width="1198" height="318" rx="19" fill="none" stroke="#FFD23F" stroke-opacity=".35" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="298" rx="19" fill="none" stroke="#58A6FF" stroke-opacity=".35" stroke-width="2"/>
 </svg>
