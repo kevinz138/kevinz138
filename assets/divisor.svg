@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="presentation">
   <defs>
     <linearGradient id="fio" x1="0" x2="1">
-      <stop offset="0" stop-color="#FFB703" stop-opacity="0"/><stop offset=".5" stop-color="#FFD23F"/><stop offset="1" stop-color="#FFB703" stop-opacity="0"/>
+      <stop offset="0" stop-color="#58A6FF" stop-opacity="0"/><stop offset=".5" stop-color="#58A6FF"/><stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
     </linearGradient>
   </defs>
   <style>
@@ -10,5 +10,5 @@
     @media (prefers-reduced-motion:reduce){*{animation:none!important}}
   </style>
   <rect x="50" y="11" width="800" height="2" rx="1" fill="url(#fio)"/>
-  <g class="p"><circle cx="450" cy="12" r="9" fill="#FFD23F" fill-opacity=".18"/><circle cx="450" cy="12" r="3.5" fill="#FFD23F"/></g>
+  <g class="p"><circle cx="450" cy="12" r="9" fill="#58A6FF" fill-opacity=".18"/><circle cx="450" cy="12" r="3.5" fill="#58A6FF"/></g>
 </svg>
