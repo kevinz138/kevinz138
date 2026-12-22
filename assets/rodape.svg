@@ -1,10 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 90" width="1000" height="90" role="presentation" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 150" width="1200" height="150" role="img" aria-label="Obrigado pela visita">
+  <defs>
+    <linearGradient id="fundo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0D1117"/><stop offset="1" stop-color="#161B22"/></linearGradient>
+    <clipPath id="recorte"><rect width="1200" height="150" rx="20"/></clipPath>
+  </defs>
   <style>
-    .a { animation: ondaA 9s linear infinite; }
-    .b { animation: ondaB 14s linear infinite; }
-    @keyframes ondaA { from { transform: translateX(0); } to { transform: translateX(-500px); } }
-    @keyframes ondaB { from { transform: translateX(-500px); } to { transform: translateX(0); } }
+    text{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,Helvetica,Arial,sans-serif}
+    .o1{animation:onda 14s linear infinite}
+    .o2{animation:onda 9s linear infinite reverse}
+    .t{opacity:0;animation:subir 1s ease-out .3s forwards}
+    @keyframes onda{from{transform:translateX(0)}to{transform:translateX(-400px)}}
+    @keyframes subir{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important;opacity:1!important}}
   </style>
-  <g transform="translate(0 40)"><path class="b" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#388bfd" fill-opacity="0.25"/></g>
-  <g transform="translate(0 54)"><path class="a" d="M0,0 Q125,-30 250,0 T500,0 T750,0 T1000,0 T1250,0 T1500,0 T1750,0 T2000,0 V120 H0 Z" fill="#58a6ff" fill-opacity="0.35"/></g>
+  <g clip-path="url(#recorte)">
+    <rect width="1200" height="150" fill="url(#fundo)"/>
+    <path class="o1" d="M0 105 Q100 75 200 105 T400 105 T600 105 T800 105 T1000 105 T1200 105 T1400 105 T1600 105 V150 H0 Z" fill="#FFD23F" fill-opacity=".10"/>
+    <path class="o2" d="M0 120 Q100 95 200 120 T400 120 T600 120 T800 120 T1000 120 T1200 120 T1400 120 T1600 120 V150 H0 Z" fill="#FFD23F" fill-opacity=".18"/>
+    <text class="t" x="600" y="58" text-anchor="middle" font-size="24" font-weight="700" fill="#FFD23F">Obrigado pela visita!</text>
+    <text class="t" x="600" y="86" text-anchor="middle" font-size="15" fill="#C9D1D9">Vamos construir algo juntos.</text>
+  </g>
+  <rect x="1" y="1" width="1198" height="148" rx="19" fill="none" stroke="#FFD23F" stroke-opacity=".3" stroke-width="2"/>
 </svg>
